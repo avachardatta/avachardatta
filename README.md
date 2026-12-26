@@ -6,7 +6,9 @@ I work with finance and GST data in Mumbai. For 3+ years I have checked and reco
 
 **Analysis:** Data cleaning and validation · Exploratory data analysis (EDA) · Basic statistics (mean, median, standard deviation, outliers)
 
-**Business documents:** KPI definition sheet · KPI tree · Data validation log · Insights and recommendations
+**Frameworks:** 7-step analysis workflow (Define, Collect, Clean, Explore, Analyze, Visualize, Communicate) · KPI tree · Insight-Impact-Action
+
+**Business templates:** KPI definition sheet · Data cleaning and validation log · Insight-Impact-Action summary
 
 ## Projects
 
