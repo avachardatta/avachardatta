@@ -8,7 +8,7 @@ I work with finance and GST data in Mumbai. For 3+ years I have checked and reco
 
 **Frameworks:** 7-step analysis workflow (Define, Collect, Clean, Explore, Analyze, Visualize, Communicate) · KPI tree · Insight-Impact-Action
 
-**Business templates:** KPI definition sheet · Data cleaning and validation log · Insight-Impact-Action summary
+**Business templates:** MBPD (problem statement) · KPI definition sheet · Data cleaning and validation log · Insight-Impact-Action summary
 
 ## Projects
 
