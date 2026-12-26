@@ -4,6 +4,10 @@ I work with finance and GST data in Mumbai. For 3+ years I have checked and reco
 
 **Tools:** SQL (PostgreSQL) · Python (Pandas, Matplotlib, Seaborn) · Excel · learning Power BI
 
+**Analysis:** Data cleaning and validation · Exploratory data analysis (EDA) · Basic statistics (mean, median, standard deviation, outliers)
+
+**Business documents:** KPI definition sheet · KPI tree · Data validation log · Insights and recommendations
+
 ## Projects
 
 | Project | Business question | Key finding |
