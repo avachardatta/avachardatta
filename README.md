@@ -1,6 +1,6 @@
 # Hi, I'm Datta Avachar
 
-Data analyst in training, based in Mumbai. For 3+ years I have checked and reconciled finance and GST data in ERP systems. Now I turn that into analysis with SQL, Python and Excel. Open to Data Analyst roles.
+I work with finance and GST data in Mumbai. For 3+ years I have checked and reconciled data in ERP systems. Now I use SQL, Python and Excel to find why numbers don't match and what to do about it. Open to Data Analyst roles.
 
 **Tools:** SQL (PostgreSQL) · Python (Pandas, Matplotlib, Seaborn) · Excel · learning Power BI
 
